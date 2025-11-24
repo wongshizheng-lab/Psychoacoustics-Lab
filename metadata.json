@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Psychoacoustics Lab",
+  "description": "An interactive educational tool demonstrating concepts of Loudness, Pitch, Timbre, and Differential Sensitivity using the Web Audio API.",
+  "requestFramePermissions": []
+}
